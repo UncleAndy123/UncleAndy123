@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+- A late night guru who bumbles around and tries to do things he has no idea what he's doing. 😪🤣
+- Attempting to create an open source Android MDM @https://github.com/UncleAndy123/Pure-speech-hmdm-android.
+- I am a servant of Jesus Christ. 
 <!--
 **UncleAndy123/UncleAndy123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
